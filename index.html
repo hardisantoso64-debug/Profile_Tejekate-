@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Homepage Sederhana</title>
+  <style>
+    /* ====== STYLE DASAR ====== */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: #f4f4f4;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* ====== HEADER ====== */
+    header {
+      background-color: #1e3d59;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    header h1 {
+      margin-bottom: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* ====== KONTEN UTAMA ====== */
+    .container {
+      max-width: 1000px;
+      margin: 20px auto;
+      padding: 20px;
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+
+    .hero {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .hero img {
+      width: 100%;
+      max-height: 350px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .hero h2 {
+      margin-top: 15px;
+      color: #1e3d59;
+    }
+
+    /* ====== BAGIAN ARTIKEL ====== */
+    .content {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: #fafafa;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      width: calc(33.33% - 20px);
+      padding: 15px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    .card h3 {
+      color: #1e3d59;
+      margin-bottom: 5px;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    /* ====== FOOTER ====== */
+    footer {
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+      background-color: #1e3d59;
+      color: white;
+    }
+
+    @media (max-width: 768px) {
+      .card {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Selamat Datang di Website Saya</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="tentang.html">Tentang</a>
+      <a href="berita.html">Berita</a>
+      <a href="contact.html">Kontak</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <img src="https://smkn9-solo.sch.id/wp-content/uploads/2025/08/WhatsApp-Image-2025-08-28-at-14.25.20-1140x855.jpeg" alt="Gambar Hero">
+      <h2>Berita & Informasi Terbaru</h2>
+      <p>Dapatkan kabar terkini seputar dunia yang menarik setiap hari.</p>
+    </section>
+
+    <section class="content">
+      <article class="card">
+        <img src="https://smkn9-solo.sch.id/wp-content/uploads/2025/08/WhatsApp-Image-2025-08-28-at-14.25.19.jpeg" alt="Berita 1">
+        <h3>Artikel Pertama</h3>
+        <p>Ini adalah deskripsi singkat dari artikel pertama di website ini.</p>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1521412644187-c49fa049e84d?q=80&w=800&auto=format&fit=crop" alt="Berita 2">
+        <h3>Artikel Kedua</h3>
+        <p>Deskripsi singkat tentang artikel kedua yang menarik untuk dibaca.</p>
+      </article>
+
+      <article class="card">
+        <img src="https://smkn9-solo.sch.id/wp-content/uploads/2025/08/WhatsApp-Image-2025-08-17-at-08.22.18-640x480.jpeg" alt="Berita 3">
+        <h3>Artikel Ketiga</h3>
+        <p>Informasi terkini yang tidak boleh Anda lewatkan hari ini.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Website Sederhana. Dibuat dengan HTML & CSS.</p>
+  </footer>
+
+</body>
+</html>

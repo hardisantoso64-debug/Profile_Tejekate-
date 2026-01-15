@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Berita Terbaru - Website Sederhana</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: #f4f4f4;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #1e3d59;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    header h1 {
+      margin-bottom: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 20px;
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #1e3d59;
+      margin-bottom: 20px;
+    }
+
+    /* === Grid Berita === */
+    .news-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .news-card {
+      background-color: #fafafa;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      width: calc(33.33% - 20px);
+      padding: 15px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+      transition: transform 0.2s;
+    }
+
+    .news-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .news-card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    .news-card h3 {
+      color: #1e3d59;
+      margin-bottom: 6px;
+    }
+
+    .news-card p {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 10px;
+    }
+
+    .news-card a {
+      color: #1e3d59;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .news-card a:hover {
+      text-decoration: underline;
+    }
+
+    /* === Artikel Utama === */
+    .featured {
+      margin-bottom: 40px;
+      text-align: center;
+    }
+
+    .featured img {
+      width: 100%;
+      max-height: 400px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 15px;
+    }
+
+    .featured h2 {
+      color: #1e3d59;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+      background-color: #1e3d59;
+      color: white;
+    }
+
+    @media (max-width: 768px) {
+      .news-card {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Berita Terbaru</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="tentang.html">Tentang</a>
+      <a href="berita.html">Berita</a>
+      <a href="contact.html">Kontak</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="featured">
+      <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?q=80&w=1200&auto=format&fit=crop" alt="Berita Unggulan">
+      <h2>Timnas Indonesia Menang Telak 3-0 di Laga Persahabatan</h2>
+      <p>
+        Dalam pertandingan persahabatan internasional malam tadi, timnas Indonesia tampil impresif dan
+        mengalahkan lawan mereka dengan skor meyakinkan 3-0. Pelatih menyebut kemenangan ini menjadi modal penting
+        menjelang turnamen utama bulan depan.
+      </p>
+    </section>
+
+    <section>
+      <h2>Berita Lainnya</h2>
+      <div class="news-grid">
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1521412644187-c49fa049e84d?q=80&w=800&auto=format&fit=crop" alt="Berita 1">
+          <h3>Klub Lokal Rekrut Pemain Muda Berbakat</h3>
+          <p>Klub X resmi mengontrak pemain muda yang bersinar di kompetisi U-19 musim lalu.</p>
+          <a href="#">Baca Selengkapnya →</a>
+        </article>
+
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=800&auto=format&fit=crop" alt="Berita 2">
+          <h3>Analisis Taktik: Formasi 4-3-3 yang Efektif</h3>
+          <p>Para analis menilai formasi ini memberi keseimbangan antara serangan dan pertahanan.</p>
+          <a href="#">Baca Selengkapnya →</a>
+        </article>
+
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1517927033932-b3d4b0b4a0c1?q=80&w=800&auto=format&fit=crop" alt="Berita 3">
+          <h3>Gol Spektakuler Jadi Sorotan Liga</h3>
+          <p>Pemain depan mencetak gol salto indah yang langsung viral di media sosial.</p>
+          <a href="#">Baca Selengkapnya →</a>
+        </article>
+
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?q=80&w=800&auto=format&fit=crop" alt="Berita 4">
+          <h3>Pertandingan Derbi Berakhir Tanpa Pemenang</h3>
+          <p>Dua tim besar bermain imbang 1-1 dalam laga penuh gengsi dan tensi tinggi.</p>
+          <a href="#">Baca Selengkapnya →</a>
+        </article>
+
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1521412644187-c49fa049e84d?q=80&w=800&auto=format&fit=crop" alt="Berita 5">
+          <h3>Stadion Baru Diresmikan</h3>
+          <p>Fasilitas modern dan ramah penonton kini hadir untuk mendukung pertandingan besar.</p>
+          <a href="#">Baca Selengkapnya →</a>
+        </article>
+
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?q=80&w=800&auto=format&fit=crop" alt="Berita 6">
+          <h3>Legenda Klub Mengumumkan Pensiun</h3>
+          <p>Pemain legendaris mengakhiri kariernya setelah lebih dari 15 tahun berkiprah.</p>
+          <a href="#">Baca Selengkapnya →</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Website Sederhana. Semua hak cipta dilindungi.</p>
+  </footer>
+
+</body>
+</html>
